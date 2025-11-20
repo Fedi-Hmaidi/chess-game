@@ -1,0 +1,16 @@
+.log-panel {
+  padding: 10px;
+  background: #1e1e1e;
+  color: white;
+  height: 300px;
+  overflow-y: auto;
+  border: 1px solid #444;
+  border-radius: 6px;
+  font-family: monospace;
+}
+
+.log-item {
+  padding: 4px 0;
+  border-bottom: 1px solid #333;
+  font-size: 13px;
+}
